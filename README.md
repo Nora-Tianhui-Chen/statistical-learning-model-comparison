@@ -37,6 +37,38 @@ Install the required packages:
 install.packages(c("ISLR2", "leaps", "glmnet"))
 ```
 
+
+## Results
+
+| Method | Test MSE |
+|---|---:|
+| Best Subset Selection | 53.0944 |
+| Forward Selection | 53.0944 |
+| Ridge Regression | 50.4630 |
+| Lasso Regression | 50.5858 |
+
+## Key Findings
+
+- Ridge regression achieved the lowest test MSE.
+- Lasso regression achieved comparable predictive
+  performance while performing variable selection.
+- Best subset and forward selection both selected
+  `rad` and `medv`, resulting in identical test MSE.
+- Lasso shrank the coefficients of `age` and `tax`
+  to zero.
+
+## Selected Hyperparameters
+
+- Ridge: lambda = 0.53095
+- Lasso: lambda = 0.06105
+
+## Limitations
+
+The results are based on a single train-test split.
+Further evaluation across multiple random splits
+would help assess the robustness of the findings.
+
+
 Run `model_comparison.R` to reproduce the analysis.
 
 ## Project Background
