@@ -1,0 +1,5 @@
+"Method","Test_MSE"
+"Best subset",53.0944183440695
+"Forward selection",53.0944183440695
+"Ridge",50.4629940905587
+"Lasso",50.5858389466362
