@@ -68,7 +68,9 @@ The results are based on a single train-test split.
 Further evaluation across multiple random splits
 would help assess the robustness of the findings.
 
+## Visualization
 
+![Model Performance Comparison](mse_comparison.png)
 Run `model_comparison.R` to reproduce the analysis.
 
 ## Project Background
